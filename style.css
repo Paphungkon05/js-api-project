@@ -1,0 +1,28 @@
+body {
+  font-family: 'Prompt', sans-serif;
+  background-color: #f4f9f9;
+  padding: 20px;
+  color: #333;
+}
+
+h1, h2 {
+  color: #006666;
+}
+
+#loading {
+  display: none;
+  color: #999;
+  margin-bottom: 10px;
+}
+
+ul#product-list {
+  list-style: none;
+  padding: 0;
+}
+
+ul#product-list li {
+  border: 1px solid #ccc;
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #fff;
+}
